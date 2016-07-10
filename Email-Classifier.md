@@ -21,17 +21,17 @@ Using a standard corpus often requires preprocessing of the data to ﬁt the tas
 Unigram, Bigram and Trigram models are developed and trained on uptrain and downtrain datasets separately. Thus we generate the unigram, bigram and trigram uptrain models and similar language models for downtrain. To generate these models, first we count the occurrences of each N-grams and then compute their conditional probabilities. While generating the N-grams, the case sensitivity was ignored, thus 'the' and 'The' are counted as same N-gram.
 
 ## Random sentence generation:
-Random sentences are generated from each of these above trained models. This was done to see which of the N-gram models generate a meaningful sentences. To generated the random sentence, a random word was selected that contained the start flag(<s>) as the current state. For Unigram, the second unigram was selected randomly. Then for each current state, the next highest probable N-gram was selected from the model and appended to the random sentence. The current state is then assigned to the new N-gram thus selected. The process is continued until the stop Flag(</s>). Some of the random sentences generated from each model is mentioned below.
+Random sentences are generated from each of these above trained models. This was done to see which of the N-gram models generate a meaningful sentences. To generated the random sentence, a random word was selected that contained the start flag(\<s\>) as the current state. For Unigram, the second unigram was selected randomly. Then for each current state, the next highest probable N-gram was selected from the model and appended to the random sentence. The current state is then assigned to the new N-gram thus selected. The process is continued until the stop Flag(</s>). Some of the random sentences generated from each model is mentioned below.
 
 ### Random sentences for Unigram model for UPTRAIN corpus:
-`<s> and any RSVP BY again and location these to any RadishesBroccoli the 25 Nancy As </s>`
-`<s> -1 it the the will that of been feeling was looking Louise if Officer payback summary I considered that contact more ID complications oil Frankie a inthe 1:00 used for with former the will it Tom She 25190 </s>`
-`<s> Public to is target enter to </s>`
+> <s> and any RSVP BY again and location these to any RadishesBroccoli the 25 Nancy As </s>  
+> <s> -1 it the the will that of been feeling was looking Louise if Officer payback summary I considered that contact more ID complications oil Frankie a inthe 1:00 used for with former the will it Tom She 25190 </s>  
+> <s> Public to is target enter to </s>  
 
 ### Random sentences for Bigram model for UPTRAIN corpus:
-`<s> Please call will appear with Northern Natural Gas Control713-853-5660 </s>`
-`<s> Ibelieve that cookie dough please give me as speculates on all thecode related matters </s>`
-`<s> Gavin discussed tomorrow only cycle to the number 877-540-9892International dial-in information contained in your PERMANENT ACCESS of the committee via e mail he be change -RRB- Number 1-800-283-1805Thanks ! </s>`
+`<s> Please call will appear with Northern Natural Gas Control713-853-5660 </s>`  
+`<s> Ibelieve that cookie dough please give me as speculates on all thecode related matters </s>`  
+`<s> Gavin discussed tomorrow only cycle to the number 877-540-9892International dial-in information contained in your PERMANENT ACCESS of the committee via e mail he be change -RRB- Number 1-800-283-1805Thanks ! </s>`  
 
 ### Random sentences for Trigram model for UPTRAIN corpus:
 `<s> Review the trends discovered from the team Doug Wood -LRB- Continental Gas -RRB- Peter Styles -LRB- EU and Continental Europe in addition to his current UK responibilities </s>`
