@@ -37,12 +37,12 @@ To handle unknown words in the test set, a special token UNK was introduced to k
 The language models were evaluated by their perplexity. Perplexity is a measurement of how well a probability distribution or probability model predicts a sample. It can be used to compare different N-gram models. A low perplexity indicates the probability distribution is good at predicting the sample thus indicating a better model.
 
 The perplexity for various language models were computed as follows:
-Perplexity for the unigram uptrain : 725.0887033207235
-Perplexity for the bigram uptrain : 8.547169568496809
-Perplexity for the trigram uptrain : 1.8830753735169108
-Perplexity for the unigram downtrain : 852.9000739198473
-Perplexity for the bigram downtrain : 11.272559284185926
-Perplexity for the trigram downtrain : 1.9245323610317608
+Perplexity for the unigram uptrain : 725.08
+Perplexity for the bigram uptrain : 8.54
+Perplexity for the trigram uptrain : 1.88
+Perplexity for the unigram downtrain : 852.9
+Perplexity for the bigram downtrain : 11.27
+Perplexity for the trigram downtrain : 1.92
 
 Perplexities appears to be consistent with our expectations as trigram complexity value for both uptrain and downtrain training corpus is less than that for unigram and bigram.
 
