@@ -44,21 +44,20 @@ Perplexities appears to be consistent with our expectations as trigram complexit
 
 # Email Classification:
 ## DA Smoothening (Customized Good Turing Algorithm):  
-Good Turing smoothening algorithm states that "Probability of any unknown word = Probability of the word seen once"
+Good Turing smoothening algorithm states that "Probability of any unknown word = Probability of the word seen once"  
 Mathematically, Probability of word with zero frequency= Nc/N  
-Discounted Probability = C*/N
-where, 
-    C*= C(Nc+1)/Nc
-    Nc= count of tokens with frequency c 
-    N is the total number of tokens in the corpus.
+Discounted Probability = C*/N  
+where,  
+    C*= C(Nc+1)/Nc  
+    Nc= count of tokens with frequency c   
+    N is the total number of tokens in the corpus.  
 
-However, the distribution fails if Nc+1 is zero. 
-Therefore, we have customized the good Turing algorithm for non-zero probability values by redistributing them over the non-zero probability values:
-Discounted count C**= C(N-N1)/N
+However, the distribution fails if Nc+1 is zero. Therefore, we have customized the good Turing algorithm for non-zero probability values by redistributing them over the non-zero probability values:  
+Discounted count C**= C(N-N1)/N  
 
-Therefore,
-	Probability of word with zero frequency= Nc/N
-	Discounted Probability = C**/N
+Therefore,  
+	Probability of word with zero frequency= Nc/N  
+	Discounted Probability = C**/N  
 
 
 Each word token in the email will be assigned probabilities based on the trained upstream and downstream models and total probability is then calculated by summing them all. Email will then be classified as UPSPEAK or DOWNSPEAK based on whichever probability value is higher.
