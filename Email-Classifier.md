@@ -3,7 +3,7 @@ Welcome to the Email Classifier wiki!
 This project implements an email classifier to determine if the email is sent from junior to senior or the other way round! This task is implemented using Language models and the implementation details are explained below.
 
 # Input dataset:
-There are 3 input files, one each for training, validation and testing. The training and validation input files contain a set of emails in the following format:
+There are 3 input files, one each for training, validation and testing. The training and validation input files contain a set of emails in the following format:  
 UPSPEAK/DOWNSPEAK  
 \*\*START\*\*  
 (email content)  
