@@ -4,10 +4,10 @@ This project implements an email classifier to determine if the email is sent fr
 
 # Input dataset:
 There are 3 input files, one each for training, validation and testing. The training and validation input files contain a set of emails in the following format:
-UPSPEAK/DOWNSPEAK 
-\*\*START\*\* 
-(email content) 
-**EOM**
+UPSPEAK/DOWNSPEAK  
+\*\*START\*\*  
+(email content)  
+\*\*EOM\*\* 
 
 The UPSEAK label indicates that the email is sent from junior to senior and the lable DOWNSPEAK indicates that the email is sent from senior to junior employee.
 
