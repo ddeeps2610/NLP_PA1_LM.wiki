@@ -24,9 +24,9 @@ Unigram, Bigram and Trigram models are developed and trained on uptrain and down
 Random sentences are generated from each of these above trained models. This was done to see which of the N-gram models generate a meaningful sentences. To generated the random sentence, a random word was selected that contained the start flag(\<s\>) as the current state. For Unigram, the second unigram was selected randomly. Then for each current state, the next highest probable N-gram was selected from the model and appended to the random sentence. The current state is then assigned to the new N-gram thus selected. The process is continued until the stop Flag(</s>). Some of the random sentences generated from each model is mentioned below.
 
 ### Random sentences for Unigram model for UPTRAIN corpus:
-> \<s\> and any RSVP BY again and location these to any RadishesBroccoli the 25 Nancy As </s>  
-> \<s\> -1 it the the will that of been feeling was looking Louise if Officer payback summary I considered that contact more ID complications oil Frankie a inthe 1:00 used for with former the will it Tom She 25190 </s>  
-> \<s\> Public to is target enter to </s>  
+> \<s\> and any RSVP BY again and location these to any RadishesBroccoli the 25 Nancy As \</s\>  
+> \<s\> -1 it the the will that of been feeling was looking Louise if Officer payback summary I considered that contact more ID complications oil Frankie a inthe 1:00 used for with former the will it Tom She 25190 \</s\>  
+> \<s\> Public to is target enter to \</s\>  
 
 ### Random sentences for Bigram model for UPTRAIN corpus:
 `<s> Please call will appear with Northern Natural Gas Control713-853-5660 </s>`  
