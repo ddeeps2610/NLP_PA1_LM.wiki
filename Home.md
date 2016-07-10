@@ -1,6 +1,10 @@
 Welcome to the Email Classifier wiki!
 
-Language models capture which sequences of words are more likely to appear in a given domain, they are applicable to many natural language processing tasks. In this project, we consider a type of text classiﬁcation problem. The goal here is to guess whether the sender of the given email is of a lower rank than the recipient (UPSPEAK) or vice versa (DOWNSPEAK) based on the content of the email. The creation of a decently performing classiﬁer for this task would conﬁrm the idea that people indeed write diﬀerently depending on the relative rank of the recipient. To do this, ﬁrst we train a language model for UPSPEAK, and another one for DOWNSPEAK. Then new models are trained using smoothing methods. Then, given an email from updown test, the probability of the email assigned by the 2 language models were computed. If the UPSPEAK model assigns the higher probability, the email is classified as UPSPEAK, else it is classified as DOWNSPEAK.
+Language models capture which sequences of words are more likely to appear in a given domain, they are applicable to many natural language processing tasks. In this project, we consider a type of text classiﬁcation problem. The goal here is to guess whether the sender of the given email is of a lower rank than the recipient (UPSPEAK) or vice versa (DOWNSPEAK) based on the content of the email. The creation of a decently performing classiﬁer for this task would conﬁrm the idea that people indeed write diﬀerently depending on the relative rank of the recipient. 
+
+To do this, ﬁrst, language models are trained for UPSPEAK and DOWNSPEAK. Then these models were further enhancedusing smoothing methods. Then, given an email from updown test, the probability of the email assigned by the 2 language models were computed. If the UPSPEAK model assigns the higher probability, the email is classified as UPSPEAK, else it is classified as DOWNSPEAK. 
+
+These models were tested on the test set presented by the Kaggle competition. These models were found to be 59.004 % accurate. The development of these models is explained below.
 
 # Input dataset:
 There are 3 input files, one each for training, validation and testing. The training and validation input files contain a set of emails in the following format:  
@@ -43,6 +47,8 @@ Perplexity for the trigram downtrain : 1.9245323610317608
 Perplexities appears to be consistent with our expectations as trigram complexity value for both uptrain and downtrain training corpus is less than that for unigram and bigram.
 
 # Email Classification:
+For email classification, Laplace smoothing was found to be inefficient in distributing the probability mass across UNK tokens, thus new customized smoothing algorithm was developed for better probability mass distribution. This algorithm is explained below.  
+
 ## DA Smoothening (Customized Good Turing Algorithm):  
 Good Turing smoothening algorithm states that "Probability of any unknown word = Probability of the word seen once"  
 Mathematically, Probability of word with zero frequency= Nc/N  
@@ -60,4 +66,4 @@ Therefore,
 	Discounted Probability = C**/N  
 
 
-Each word token in the email will be assigned probabilities based on the trained upstream and downstream models and total probability is then calculated by summing them all. Email will then be classified as UPSPEAK or DOWNSPEAK based on whichever probability value is higher.
+Each word token in the email will be assigned probabilities based on the trained upstream and downstream models and total probability is then calculated by summing them all. Email will then be classified as UPSPEAK or DOWNSPEAK based on whichever probability value is higher. These models are tested on the emails presented by the Kaggle competition and found to be 59.004 % accurate.
